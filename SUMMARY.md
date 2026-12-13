@@ -66,4 +66,5 @@
   * [Bluetooth](troubleshooting/bluetooth.md)
   * [Current Sensor](troubleshooting/current-sensor.md)
   * [Incorrect Data](troubleshooting/incorrect-data.md)
+  * [Common Questions](troubleshooting/common-questions.md)
 * [Contributing](contributing.md)

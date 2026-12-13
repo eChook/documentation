@@ -1,7 +1,11 @@
 # Voltage
 
-- **V2 Arduino code (code version 2.0 or later):** enter these calibration values in the calibration web app at [configure.echook.uk](https://configure.echook.uk).
-- **Legacy Arduino code (below version 2.0):** update these values in `calibration.h` and re-upload the code.
+* **V2 Arduino code (code version 2.0 or later):** enter these calibration values in the calibration web app at [configure.echook.uk](https://configure.echook.uk).
+* **Legacy Arduino code (below version 2.0):** update these values in `calibration.h` and re-upload the code.
+
+{% hint style="info" %}
+Calibration is stored on the Arduino, so re-uploading the code does not clear it. If voltages look impossible after calibrating, press Reset at [configure.echook.uk](https://configure.echook.uk) to return to the defaults, then calibrate again.
+{% endhint %}
 
 ## Calibrating 24V
 
@@ -39,8 +43,10 @@ $$
 4. For legacy code versions, open `calibration.h` and update `CAL_BATTERY_LOWER` with the result.
 5. For V2 code versions, enter the same value in the web app.
 
+The default value is 6.15, the same as the default for the 24V calibration:
+
 ```c
-const float CAL_BATTERY_LOWER       = 3.071;
+const float CAL_BATTERY_LOWER       = 6.15;
 ```
 
 ## Reference Voltage

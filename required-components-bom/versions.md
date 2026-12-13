@@ -79,3 +79,8 @@ Version 2.0 of the board contains some major changes, but retains the same featu
 
 It moves away from an assemble-it-yourself kit to a pre-assembled board with predominantly surface-mount components - this has enabled a higher component count and more complex circuits, offering a far more electronically robust board. There is a blog post going into more details of the changes [here](https://shop.echook.uk/?p=444).
 
+### V2.1
+
+{% hint style="info" %}
+On V2.1 boards the green 24V LED lights when the board is powered from USB alone. This is expected, and was changed in V2.1.1.
+{% endhint %}

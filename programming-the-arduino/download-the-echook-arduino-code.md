@@ -16,9 +16,12 @@ The Bounce2 library is used in the eChook code to debounce button inputs.
 
 The eChook code is hosted on GitHub. Download the latest version from the link below and extract it to a suitable working directory, for example: ...\My Documents\eChook.
 
+{% hint style="warning" %}
+Download the newest release marked **Latest**. Pre-release and beta versions are untested. Each release's notes list what it fixes.
+{% endhint %}
+
 {% embed url="https://github.com/eChook/eChook-Arduino-Nano/releases/" %}
 Link to eChook code releases for the eChook Nano
 {% endembed %}
 
 <figure><img src="../.gitbook/assets/image (10).png" alt=""><figcaption><p>Under the Assets heading, click "Source code (zip)" to initiate download.</p></figcaption></figure>
-

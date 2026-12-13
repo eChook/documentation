@@ -15,18 +15,18 @@ There are two common ways to use throttle input with the eChook, depending on wh
 
 #### Logger only
 
-The eChook must share the same ground reference, normally battery negative, as the motor control system. Only the throttle signal is fed into the eChook board.
+Only the throttle signal is fed into the eChook board. The eChook reads it against its own ground, which is normally battery negative, the same reference the motor control system uses. Do not add a ground wire between the throttle and the eChook.
 
 | Throttle                            | eChook Throttle Connector |
 | ----------------------------------- | ------------------------- |
 | Not Connected                       | 5V                        |
 | Throttle Signal to Motor Controller | In                        |
-| Not Connected - shared GND          | GND                       |
+| Not Connected                       | GND                       |
 
 {% hint style="danger" %}
-**If using a 4QD controller DO NOT connect the 4QD Ground to the eChook Ground.**
+**If using a 4QD controller (including the Porter), DO NOT connect the controller's ground to the eChook ground.**
 
-4QD controllers have built-in reverse polarity protection (unless you have a variant that explicitly states it does not). This can create a small voltage offset between 4QD ground and chassis/eChook ground. If these grounds are connected and the motor runs, significant current may flow through the ground wire, potentially melting wiring and damaging the eChook board.
+4QD controllers have built-in reverse polarity protection: a MOSFET on the low (negative) side, unless you have a variant that explicitly states it does not. This puts the controller's ground slightly above battery negative. If the two grounds are connected, the link bypasses that MOSFET and carries motor current, potentially melting wiring and damaging the eChook board.
 {% endhint %}
 
 #### Fully connected

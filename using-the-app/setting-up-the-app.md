@@ -1,6 +1,6 @@
 # Setting up the App
 
-Omni Telemetry is the standard app path. The eChook app instructions are kept for legacy/fallback use.
+Omni Telemetry is the app to use. The legacy eChook app is no longer supported; its instructions are kept for teams still running it.
 
 {% tabs %}
 {% tab title="Omni Telemetry" %}
@@ -11,9 +11,15 @@ Select the paired eChook Bluetooth device from the Bluetooth devices menu.
 Select which (if any) data upload service to use from the Data Upload menu (you may need to dismiss the "waiting for throttle" notification to see the "Upload To" option).
 
 Note that the Omni app continues running when exited. To exit the app, select 'Close' from the three dot menu. When running in the background a notification is displayed to inform you.
+
+For what the Bluetooth and cloud icons mean, see [Reading the Omni app](./#reading-the-omni-app).
 {% endtab %}
 
-{% tab title="eChook App (Legacy)" %}
+{% tab title="eChook App (Legacy, unsupported)" %}
+{% hint style="warning" %}
+The legacy eChook app is no longer supported and does not install from the Play Store. Use Omni Telemetry for new setups.
+{% endhint %}
+
 The app needs a little configuring before it is ready to log data. Open the app and go into the Settings menu.
 
 First select which bluetooth device to log data from. Tap ‘Select Bluetooth Device’ and select the eChook you just paired from the list:
@@ -29,8 +35,3 @@ If the car is running gears, enter the number of teeth on the motor sprocket and
 While you are here you can enable Location tracking, which will enable logging of GPS speed, location and altitude and is needed in order for the app to detect laps.
 {% endtab %}
 {% endtabs %}
-
-
-
-
-
