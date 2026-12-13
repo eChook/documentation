@@ -41,6 +41,10 @@ The eChook provides 5V power and ground reference while reading throttle output.
 
 These tables apply to each throttle type described below.
 
+{% hint style="warning" %}
+**Throttle into the eChook, eChook driving a 4QD Porter:** the ground must be connected. Take the eChook ground to the Porter's high current ground terminal, not the ground pin on its small control connector. See [PWM Output](pwm-output.md).
+{% endhint %}
+
 ### Throttle Types
 
 As well as different connection methods, there are multiple throttle types used in Greenpower racing, and each has different wiring requirements:
