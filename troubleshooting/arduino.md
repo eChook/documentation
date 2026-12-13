@@ -1,12 +1,20 @@
 # Arduino
 
-## Arduino Failure
+## Arduino hot to the touch
 
-Occasional Arduino failures have been reported on eChook V1 boards, and we suspect they may be more common than currently reported. A key indicator is the Arduino chip becoming hot to the touch.
+Arduino failures are rare. Most reports have been on V1 boards, with one on a V2 board. The key sign is the Arduino chip becoming hot to the touch (too hot to comfortably hold a finger against).
 
-If you see this, please email info@echook.uk with supporting details, including your eChook PCB version, Arduino model, purchase date, duration of use, and the circumstances under which the failure occurred.
+A hot Arduino has failed and needs replacing. Any Arduino Nano Every, or a Nano with an ATmega328P, will work. A failed Arduino can also light the 24V fault LED, because it draws more current than the board allows.
 
-If the Arduino is getting hot to the touch (too hot to comfortably hold a finger against) a new Arduino is required.
+Before fitting a new one, find the cause so it does not happen again:
+
+* **Voltage fed into a 5V pin.** Every 5V pin on the eChook is an output. Never connect another 5V supply (for example from a motor controller) to them, and check no 12V or 24V wire can touch them. This is the one fault the board cannot protect against.
+* **Loose or intermittent connections.** These can cause voltage spikes. Pull-test and continuity-test every power and sensor wire.
+* **Conductive items under the board,** such as washers or loose wire strands.
+
+Then check the new Arduino's 5V and 3.3V pins read correctly before refitting everything.
+
+If you have had a failure, please tell us your board version, Arduino model, purchase date, how long it had been in use, what was happening when it failed, and which part of the Arduino got hot. It helps us find the cause.
 
 ## Arduino Compiling and Uploading
 
@@ -18,8 +26,14 @@ The most common issues can be addressed with the following checks:
 
 * Install the latest [Arduino IDE](https://www.arduino.cc/en/Main/Software).
 * Install the [CH340 Drivers](../programming-the-arduino/arduino-ch340-drivers.md).
-* Select the [correct board and COM port](../programming-the-arduino/).
+* Select the [correct board and COM port](../programming-the-arduino/). Selecting Nano when you have a Nano Every (or the other way round) stops recent releases compiling.
 * Install the [Bounce2 Library](../programming-the-arduino/download-the-echook-arduino-code.md).
-* Re-download the [eChook code](https://github.com/eChook/eChook-Arduino-Nano) to ensure no local changes have been made.
+* Re-download the [eChook code](https://github.com/eChook/eChook-Arduino-Nano/releases) to ensure no local changes have been made. Use the newest release marked Latest; pre-release and beta versions are untested.
 
-If it still fails, take a copy of the errors and post it on the [forum](https://echook.boards.net), or contact us on webchat, and we'll help you decipher it.
+{% hint style="info" %}
+On a Nano Every, the message `jtagmkII_initialize(): Cannot locate flash and boot memories in description` can be ignored if the upload completes.
+{% endhint %}
+
+## Still stuck?
+
+Ask on the [forum](https://echook.boards.net), use the webchat, or email info@echook.uk. For upload problems, include a copy of the errors. The [what to send us](./#what-to-send-us) list helps us answer faster.

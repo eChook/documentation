@@ -1,8 +1,12 @@
 # Power
 
+{% hint style="danger" %}
+**Every 5V pin on the eChook is an output.** Never connect another 5V supply to them, and make sure no 12V or 24V wire can touch them. This is the one fault the board cannot protect against, and it destroys the Arduino.
+{% endhint %}
+
 ## Fault LEDs
 
-If the 24V fault LED is lit, the board is trying to draw more than 300mA from the 24V supply. This usually indicates a short circuit on the PCB. Also check for any conductive items under the PCB. A failed (hot) arduino can also cause this to light.
+If the 24V fault LED is lit, the board is trying to draw more than 300mA from the 24V supply. This usually indicates a short circuit on the PCB. Also check for any conductive items under the PCB. A failed (hot) Arduino can also cause this to light: see [Arduino hot to the touch](arduino.md#arduino-hot-to-the-touch).
 
 If any of the 5V fault LEDs are lit, there is likely a harness fault causing a short circuit in the harness attached to the connector nearest the lit fault LED. This can also indicate a failed sensor if it has failed short-circuit.
 
@@ -31,4 +35,6 @@ If the 5V rail doesn't recover, move on to removing the Bluetooth module, Arduin
 
 If there is still an issue, there is a short directly on the PCB. This could be an assembly issue, or physical damage to the PCB.
 
-If you need further help, contact us on the forum or webchat.
+## Still stuck?
+
+Ask on the [forum](https://echook.boards.net), use the webchat, or email info@echook.uk. The [what to send us](./#what-to-send-us) list helps us answer faster.
